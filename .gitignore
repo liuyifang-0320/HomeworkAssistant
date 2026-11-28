@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend and builds
+node_modules/
+dist/
+coverage/
+.vite/
+npm-debug.log*
+
+# Local state, exports and SQLite files
+data/
+runtime/
+uploads/
+files/
+exports/
+mail-outbox/
+backups/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+*.db-journal
+*.zip
+*.bak
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/config.local.json
+/stage03e.config.json
+admin-token.txt
+auth-recovery.json
+first-admin.json
+login-permit.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+{
+  "data_dir": "./data",
+  "port": 8000,
+  "registration_enabled": false
+}
